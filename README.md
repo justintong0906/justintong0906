@@ -14,11 +14,11 @@ AI Solutions Engineer and CS senior at the University of Central Florida (gradua
 
 ## Tech
 
-**Languages:** Python, TypeScript, JavaScript, Java, SQL, C, C++, C#
-**AI/ML:** RAG, AI agents and tool calling, LangChain, LiteLLM, Ollama, OpenAI API, PyTorch, scikit-learn
-**Backend and data:** FastAPI, NestJS, Node.js/Express, PostgreSQL, Neo4j, Qdrant, MongoDB, Supabase
-**Frontend:** React, React Native
-**Cloud and DevOps:** AWS, Azure, Docker, CI/CD, Linux, pytest, SLURM
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL, C, C++, C#
+- **AI/ML:** RAG, AI agents and tool calling, LangChain, LiteLLM, Ollama, OpenAI API, PyTorch, scikit-learn
+- **Backend and data:** FastAPI, NestJS, Node.js/Express, PostgreSQL, Neo4j, Qdrant, MongoDB, Supabase
+- **Frontend:** React, React Native
+- **Cloud and DevOps:** AWS, Azure, Docker, CI/CD, Linux, pytest, SLURM
 
 ## Contact
 
